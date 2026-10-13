@@ -7,10 +7,7 @@
 
 <p align="center">
   <a href="https://gabriel-scharnberg.gabrielscharnberg.workers.dev/">
-    <img src="https://img.shields.io/badge/Portfólio-Visitar-2ea44f?style=for-the-badge">
-  </a>
-  <a href="https://www.linkedin.com/in/gabriel-scharnberg-20a6a8192">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+      <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
 </p>
 
